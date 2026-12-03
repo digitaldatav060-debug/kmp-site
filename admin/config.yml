@@ -1,0 +1,332 @@
+# =====================================================================
+#  KMP – Decap CMS
+#  Login: DecapBridge (email + password) → commits to GitHub → GitHub Pages
+# =====================================================================
+
+backend:
+  name: git-gateway
+  repo: digitaldatav060-debug/kmp-site
+  branch: main
+  # ↓↓ Replace SITE-ID with the id DecapBridge gives you (Step 3 in the guide)
+  identity_url: https://auth.decapbridge.com/sites/SITE-ID
+  gateway_url: https://gateway.decapbridge.com
+
+  commit_messages:
+    create: Create {{collection}} “{{slug}}” - {{author-name}} via DecapBridge
+    update: Update {{collection}} “{{slug}}” - {{author-name}} via DecapBridge
+    delete: Delete {{collection}} “{{slug}}” - {{author-name}} via DecapBridge
+    uploadMedia: Upload “{{path}}” - {{author-name}} via DecapBridge
+    deleteMedia: Delete “{{path}}” - {{author-name}} via DecapBridge
+
+# Used only when the CMS is opened on localhost with `npx decap-server`
+local_backend: true
+
+site_url: https://digitaldatav060-debug.github.io/kmp-site/
+display_url: https://digitaldatav060-debug.github.io/kmp-site/
+logo_url: https://digitaldatav060-debug.github.io/kmp-site/uploads/logo-band.jpg
+
+# Every new image / video the client uploads goes into /uploads
+# (no leading slash, because the site lives under /kmp-site/)
+media_folder: uploads
+public_folder: uploads
+
+collections:
+  - name: site
+    label: "محتوى الموقع"
+    label_singular: "محتوى الموقع"
+    description: "كل نصوص وصور وفيديوهات الموقع. بعد الحفظ (Publish) التعديل يظهر على الموقع خلال دقيقة إلى 3 دقايق."
+    editor:
+      preview: false
+    files:
+      - name: data
+        label: "الصفحة الرئيسية"
+        file: data.json
+        format: json
+        fields:
+
+          # ---------------------------------------------------------- SEO
+          - label: "عنوان التاب في المتصفح"
+            name: seo
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "العنوان", name: title, widget: string }
+
+          # ---------------------------------------------------------- NAV
+          - label: "الشريط العلوي (القائمة)"
+            name: nav
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "الشعار (حروف)", name: mark, widget: string }
+              - { label: "اسم الشركة", name: name, widget: string }
+              - { label: "زرار About", name: about, widget: string }
+              - { label: "زرار Services", name: services, widget: string }
+              - { label: "زرار Work", name: work, widget: string }
+              - { label: "زرار Identity", name: identity, widget: string }
+              - { label: "زرار Contact", name: contact, widget: string }
+
+          # ---------------------------------------------------------- HERO
+          - label: "الغلاف الرئيسي (أول الصفحة)"
+            name: hero
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "صورة الغلاف (طولية 1080×1920)", name: image, widget: image, choose_url: false }
+              - { label: "وصف الصورة (لجوجل)", name: alt, widget: string }
+              - { label: "نص الزرار", name: button, widget: string }
+
+          # ---------------------------------------------------------- ABOUT
+          - label: "من نحن"
+            name: about
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "العنوان الصغير (إنجليزي)", name: kicker_en, widget: string }
+              - { label: "العنوان الصغير (عربي)", name: kicker_ar, widget: string }
+              - { label: "العنوان الكبير (Enter = سطر جديد)", name: title, widget: text }
+              - { label: "النص الإنجليزي", name: text_en, widget: text }
+              - { label: "العنوان العربي", name: title_ar, widget: string }
+              - { label: "النص العربي", name: text_ar, widget: text }
+              - { label: "صورة الخلفية", name: background, widget: image, choose_url: false }
+              - { label: "صورة العدسة 1", name: lens_a, widget: image, choose_url: false }
+              - { label: "صورة العدسة 2", name: lens_b, widget: image, choose_url: false }
+              - { label: "رؤيتنا – العنوان العربي", name: vision_title_ar, widget: string }
+              - { label: "رؤيتنا – العنوان الإنجليزي", name: vision_title_en, widget: string }
+              - { label: "رؤيتنا – النص الإنجليزي", name: vision_en, widget: text }
+              - { label: "رؤيتنا – النص العربي", name: vision_ar, widget: text }
+
+          # ---------------------------------------------------------- MISSION
+          - label: "رسالتنا (الشريط الأحمر)"
+            name: mission
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "العنوان", name: title_ar, widget: string }
+              - { label: "النص الإنجليزي", name: text_en, widget: text }
+              - { label: "النص العربي", name: text_ar, widget: text }
+              - { label: "صورة العدسة", name: image, widget: image, choose_url: false }
+
+          # ---------------------------------------------------------- BANDS
+          - label: "الشرائط الحمراء وصورها"
+            name: bands
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "خلفية كل الشرائط الحمراء", name: background, widget: image, choose_url: false }
+              - { label: "صورة الكلاكيت (قبل الأعمال)", name: work_image, widget: image, choose_url: false }
+              - { label: "صورة الدرون (قبل لماذا نحن)", name: why_image, widget: image, choose_url: false }
+
+          # ---------------------------------------------------------- SERVICES
+          - label: "خدماتنا"
+            name: services
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "العنوان الصغير (إنجليزي)", name: kicker_en, widget: string }
+              - { label: "العنوان الصغير (عربي)", name: kicker_ar, widget: string }
+              - { label: "العنوان (إنجليزي)", name: title_en, widget: string }
+              - { label: "العنوان (عربي)", name: title_ar, widget: string }
+              - label: "الخدمات"
+                label_singular: "خدمة"
+                name: items
+                widget: list
+                collapsed: true
+                summary: "{{fields.title_ar}} – {{fields.title_en}}"
+                fields:
+                  - label: "الأيقونة"
+                    name: icon
+                    widget: select
+                    default: video
+                    options:
+                      - { label: "كلاكيت / فيديو", value: video }
+                      - { label: "كاميرا", value: camera }
+                      - { label: "تشغيل (Play)", value: play }
+                      - { label: "مشاركة (سوشيال)", value: share }
+                      - { label: "قلم تصميم", value: pen }
+                  - { label: "اسم الخدمة (إنجليزي)", name: title_en, widget: string }
+                  - { label: "اسم الخدمة (عربي)", name: title_ar, widget: string }
+
+          # ---------------------------------------------------------- SECTORS
+          - label: "قطاعات نعمل معها"
+            name: sectors
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "العنوان الصغير (إنجليزي)", name: kicker_en, widget: string }
+              - { label: "العنوان الصغير (عربي)", name: kicker_ar, widget: string }
+              - { label: "العنوان (إنجليزي)", name: title_en, widget: string }
+              - { label: "العنوان (عربي)", name: title_ar, widget: string }
+              - label: "القطاعات"
+                label_singular: "قطاع"
+                name: items
+                widget: list
+                collapsed: true
+                summary: "{{fields.ar}} – {{fields.en}}"
+                fields:
+                  - { label: "الاسم (عربي)", name: ar, widget: string }
+                  - { label: "الاسم (إنجليزي)", name: en, widget: string }
+
+          # ---------------------------------------------------------- WORK / VIDEOS
+          - label: "أعمالنا (الفيديوهات)"
+            name: work
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "العنوان الصغير (إنجليزي)", name: kicker_en, widget: string }
+              - { label: "العنوان الصغير (عربي)", name: kicker_ar, widget: string }
+              - { label: "العنوان (إنجليزي)", name: title_en, widget: string }
+              - { label: "العنوان (عربي)", name: title_ar, widget: string }
+              - label: "أقسام الأعمال"
+                label_singular: "قسم"
+                name: groups
+                widget: list
+                collapsed: true
+                summary: "{{fields.title_ar}} – {{fields.title_en}}"
+                fields:
+                  - { label: "اسم القسم (إنجليزي)", name: title_en, widget: string }
+                  - { label: "اسم القسم (عربي)", name: title_ar, widget: string }
+                  - label: "فيديوهات القسم"
+                    label_singular: "فيديو"
+                    name: videos
+                    widget: list
+                    collapsed: true
+                    summary: "{{fields.video}}"
+                    fields:
+                      - label: "ملف الفيديو (MP4 – H.264)"
+                        name: video
+                        widget: file
+                        choose_url: false
+                        hint: "ارفع MP4. يُفضل يكون مضغوط للويب (1080p) وحجمه صغير قدر الإمكان."
+                      - label: "صورة الغلاف (اختياري)"
+                        name: poster
+                        widget: image
+                        required: false
+                        choose_url: false
+                        hint: "الصورة اللي بتظهر قبل تشغيل الفيديو. لو سبتها فاضية هيظهر أول فريم."
+                      - label: "شكل الفيديو"
+                        name: ratio
+                        widget: select
+                        required: false
+                        default: "auto"
+                        hint: "سيبها «تلقائي» والموقع هيعرف شكل الفيديو لوحده."
+                        options:
+                          - { label: "تلقائي (يتعرف لوحده)", value: "auto" }
+                          - { label: "طولي (موبايل / ريلز) 9:16", value: "9/16" }
+                          - { label: "عرضي (يوتيوب) 16:9", value: "16/9" }
+                          - { label: "مربع 1:1", value: "1/1" }
+                          - { label: "بورتريه 4:5", value: "4/5" }
+
+          # ---------------------------------------------------------- IDENTITY
+          - label: "الهوية البصرية والموك اب"
+            name: identity
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "العنوان الصغير (إنجليزي)", name: kicker_en, widget: string }
+              - { label: "العنوان الصغير (عربي)", name: kicker_ar, widget: string }
+              - { label: "العنوان (إنجليزي – Enter = سطر جديد)", name: title_en, widget: text }
+              - { label: "العنوان (عربي)", name: title_ar, widget: string }
+              - { label: "الوصف (إنجليزي)", name: lead_en, widget: text }
+              - { label: "الوصف (عربي)", name: lead_ar, widget: text }
+              - { label: "جملة لف السديري (إنجليزي)", name: vest_hint_en, widget: string }
+              - { label: "جملة لف السديري (عربي)", name: vest_hint_ar, widget: string }
+              - label: "صور الموك اب"
+                label_singular: "صورة"
+                name: items
+                widget: list
+                collapsed: true
+                summary: "{{fields.title_ar}} – {{fields.title_en}}"
+                fields:
+                  - label: "شكل الكارت"
+                    name: layout
+                    widget: select
+                    default: wide
+                    options:
+                      - { label: "عريض", value: wide }
+                      - { label: "عادي (بيتمايل)", value: sway }
+                      - { label: "عادي (بيقرّب)", value: push }
+                      - { label: "طولي", value: pen }
+                      - { label: "عادي", value: normal }
+                      - { label: "بيلف (أمام وخلف) – مرة واحدة بس", value: vest }
+                  - { label: "الصورة", name: image, widget: image, choose_url: false }
+                  - { label: "صورة الخلف (للكارت اللي بيلف بس)", name: image_back, widget: image, required: false, choose_url: false }
+                  - { label: "وصف الصورة", name: alt, widget: string, required: false }
+                  - { label: "وصف صورة الخلف", name: alt_back, widget: string, required: false }
+                  - { label: "التصنيف (إنجليزي)", name: category, widget: string }
+                  - { label: "الاسم (إنجليزي)", name: title_en, widget: string }
+                  - { label: "الاسم (عربي)", name: title_ar, widget: string }
+
+          # ---------------------------------------------------------- WHY
+          - label: "لماذا نحن"
+            name: why
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "العنوان الصغير (إنجليزي)", name: kicker_en, widget: string }
+              - { label: "العنوان الصغير (عربي)", name: kicker_ar, widget: string }
+              - { label: "العنوان (إنجليزي)", name: title_en, widget: string }
+              - { label: "العنوان (عربي)", name: title_ar, widget: string }
+              - label: "الأسباب"
+                label_singular: "سبب"
+                name: items
+                widget: list
+                collapsed: true
+                summary: "{{fields.ar}}"
+                fields:
+                  - { label: "النص (إنجليزي)", name: en, widget: string }
+                  - { label: "النص (عربي)", name: ar, widget: string }
+
+          # ---------------------------------------------------------- LOGO BAND
+          - label: "صورة اللوجو (قبل التواصل)"
+            name: logo_band
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "الصورة", name: image, widget: image, choose_url: false }
+              - { label: "وصف الصورة (لجوجل)", name: alt, widget: string }
+
+          # ---------------------------------------------------------- CONTACT
+          - label: "تواصل معنا"
+            name: contact
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "العنوان الصغير (إنجليزي)", name: kicker_en, widget: string }
+              - { label: "العنوان الصغير (عربي)", name: kicker_ar, widget: string }
+              - { label: "السطر الكبير الأول", name: line1, widget: string }
+              - { label: "السطر الكبير التاني (أحمر)", name: line2, widget: string }
+              - { label: "نص الزرار", name: button, widget: string }
+              - { label: "لينك الزرار (tel:+20… أو https://…)", name: button_link, widget: string }
+              - label: "وسائل التواصل"
+                label_singular: "وسيلة تواصل"
+                name: items
+                widget: list
+                collapsed: true
+                summary: "{{fields.label}}"
+                fields:
+                  - label: "النوع (الأيقونة)"
+                    name: type
+                    widget: select
+                    default: phone
+                    options:
+                      - { label: "تليفون", value: phone }
+                      - { label: "واتساب", value: whatsapp }
+                      - { label: "إنستجرام", value: instagram }
+                      - { label: "فيسبوك", value: facebook }
+                      - { label: "إيميل", value: email }
+                      - { label: "لينك تاني", value: link }
+                  - { label: "النص اللي بيظهر", name: label, widget: string }
+                  - label: "اللينك"
+                    name: link
+                    widget: string
+                    hint: "تليفون: tel:+201013731721 — واتساب: https://wa.me/201013731721 — إيميل: mailto:name@mail.com"
+
+          # ---------------------------------------------------------- FOOTER
+          - label: "آخر الصفحة (الفوتر)"
+            name: footer
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "النص الإنجليزي", name: en, widget: string }
+              - { label: "النص العربي", name: ar, widget: string }

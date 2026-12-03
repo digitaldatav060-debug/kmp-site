@@ -1,0 +1,354 @@
+{
+  "seo": {
+    "title": "KMP | Kamera Media Production"
+  },
+  "nav": {
+    "mark": "KMP",
+    "name": "KAMERA MEDIA PRODUCTION",
+    "about": "About",
+    "services": "Services",
+    "work": "Work",
+    "identity": "Identity",
+    "contact": "Contact"
+  },
+  "hero": {
+    "image": "uploads/hero.png",
+    "alt": "KMP Kamera Media Production - Belal Ouda",
+    "button": "CLICK HERE"
+  },
+  "about": {
+    "kicker_en": "About Us",
+    "kicker_ar": "من نحن",
+    "title": "We turn ideas into\ncontent that lasts.",
+    "text_en": "A company specialized in visual and advertising content. We work with restaurants, cafes, events, real estate, engineering companies, skincare and kids brands, and retail stores, turning the client's idea into content that delivers their message and leaves an impact on their audience.",
+    "title_ar": "من نحن؟",
+    "text_ar": "شركة متخصصة في صناعة المحتوى المرئي والإعلاني. نعمل مع المطاعم والكافيهات والفعاليات والعقارات والشركات الهندسية وعلامات العناية بالبشرة والأطفال والمحلات التجارية، ونحوّل فكرة العميل إلى محتوى يوصل رسالته ويترك أثر عند جمهوره.",
+    "background": "uploads/about-bg.jpg",
+    "lens_a": "uploads/lens-a.png",
+    "lens_b": "uploads/lens-b.png",
+    "vision_title_ar": "رؤيتنا",
+    "vision_title_en": "Our Vision",
+    "vision_en": "To be the first choice for companies and brands in media production.",
+    "vision_ar": "أن نكون الاختيار الأول للشركات والعلامات التجارية في مجال الإنتاج الإعلامي."
+  },
+  "mission": {
+    "title_ar": "رسالتنا",
+    "text_en": "To deliver creative content that serves our clients' goals, with consistent quality and full commitment to deadlines.",
+    "text_ar": "تقديم محتوى إبداعي يخدم أهداف عملائنا، بجودة ثابتة والتزام كامل بالمواعيد.",
+    "image": "uploads/mission-lens.png"
+  },
+  "bands": {
+    "background": "uploads/band-bg.jpg",
+    "work_image": "uploads/clapper.png",
+    "why_image": "uploads/drone.png"
+  },
+  "services": {
+    "kicker_en": "Services",
+    "kicker_ar": "خدماتنا",
+    "title_en": "What we do",
+    "title_ar": "خدماتنا",
+    "items": [
+      {
+        "icon": "video",
+        "title_en": "Advertising & Corporate Video Production",
+        "title_ar": "إنتاج الفيديوهات الإعلانية والتعريفية"
+      },
+      {
+        "icon": "camera",
+        "title_en": "Photography & Video Editing",
+        "title_ar": "التصوير والمونتاج"
+      },
+      {
+        "icon": "play",
+        "title_en": "Motion Graphics",
+        "title_ar": "موشن جرافيك"
+      },
+      {
+        "icon": "share",
+        "title_en": "Social Media Content Management",
+        "title_ar": "إدارة المحتوى على السوشيال ميديا"
+      },
+      {
+        "icon": "pen",
+        "title_en": "Brand Identity & Print Design",
+        "title_ar": "تصميم الهويات البصرية والمطبوعات"
+      }
+    ]
+  },
+  "sectors": {
+    "kicker_en": "Sectors",
+    "kicker_ar": "قطاعات نعمل معها",
+    "title_en": "Who we work with",
+    "title_ar": "قطاعات نعمل معها",
+    "items": [
+      {
+        "ar": "المطاعم والكافيهات",
+        "en": "Restaurants & Cafes"
+      },
+      {
+        "ar": "الفعاليات",
+        "en": "Events"
+      },
+      {
+        "ar": "العقارات",
+        "en": "Real Estate"
+      },
+      {
+        "ar": "الهندسة والمقاولات",
+        "en": "Engineering & Contracting"
+      },
+      {
+        "ar": "العناية بالبشرة",
+        "en": "Skincare"
+      },
+      {
+        "ar": "الأطفال",
+        "en": "Kids"
+      },
+      {
+        "ar": "المحلات التجارية",
+        "en": "Retail"
+      }
+    ]
+  },
+  "work": {
+    "kicker_en": "Portfolio",
+    "kicker_ar": "أعمالنا",
+    "title_en": "Our Work",
+    "title_ar": "أعمالنا حسب القطاع",
+    "groups": [
+      {
+        "title_en": "Restaurants & Cafes",
+        "title_ar": "المطاعم والكافيهات",
+        "videos": [
+          {
+            "video": "uploads/restaurants-cafe.mp4",
+            "poster": "uploads/restaurants-cafe.jpg",
+            "ratio": "9/16"
+          },
+          {
+            "video": "uploads/restaurants-pizza.mp4",
+            "poster": "uploads/restaurants-pizza.jpg",
+            "ratio": "9/16"
+          }
+        ]
+      },
+      {
+        "title_en": "Real Estate",
+        "title_ar": "العقارات",
+        "videos": [
+          {
+            "video": "uploads/realestate-1.mp4",
+            "poster": "uploads/realestate-1.jpg",
+            "ratio": "9/16"
+          },
+          {
+            "video": "uploads/realestate-2.mp4",
+            "poster": "uploads/realestate-2.jpg",
+            "ratio": "9/16"
+          },
+          {
+            "video": "uploads/realestate-3.mp4",
+            "poster": "uploads/realestate-3.jpg",
+            "ratio": "16/9"
+          }
+        ]
+      },
+      {
+        "title_en": "Skincare",
+        "title_ar": "العناية بالبشرة",
+        "videos": [
+          {
+            "video": "uploads/skincare-clinic1.mp4",
+            "poster": "uploads/skincare-clinic1.jpg",
+            "ratio": "9/16"
+          },
+          {
+            "video": "uploads/skincare-devices.mp4",
+            "poster": "uploads/skincare-devices.jpg",
+            "ratio": "9/16"
+          },
+          {
+            "video": "uploads/skincare-lab.mp4",
+            "poster": "uploads/skincare-lab.jpg",
+            "ratio": "9/16"
+          },
+          {
+            "video": "uploads/skincare-podcast.mp4",
+            "poster": "uploads/skincare-podcast.jpg",
+            "ratio": "9/16"
+          },
+          {
+            "video": "uploads/skincare-procedures.mp4",
+            "poster": "uploads/skincare-procedures.jpg",
+            "ratio": "9/16"
+          }
+        ]
+      },
+      {
+        "title_en": "Retail",
+        "title_ar": "المحلات التجارية",
+        "videos": [
+          {
+            "video": "uploads/shops-asia1.mp4",
+            "poster": "uploads/shops-asia1.jpg",
+            "ratio": "9/16"
+          },
+          {
+            "video": "uploads/shops-asia2.mp4",
+            "poster": "uploads/shops-asia2.jpg",
+            "ratio": "9/16"
+          },
+          {
+            "video": "uploads/shops-asia3.mp4",
+            "poster": "uploads/shops-asia3.jpg",
+            "ratio": "9/16"
+          },
+          {
+            "video": "uploads/shops-asia4.mp4",
+            "poster": "uploads/shops-asia4.jpg",
+            "ratio": "9/16"
+          }
+        ]
+      }
+    ]
+  },
+  "identity": {
+    "kicker_en": "Brand Identity & Mockups",
+    "kicker_ar": "الهوية البصرية والموك اب",
+    "title_en": "One identity,\nevery touchpoint.",
+    "title_ar": "الهوية البصرية",
+    "lead_en": "We design a complete identity that appears consistently at every client touchpoint, from the business card to print materials and promotional gifts.",
+    "lead_ar": "نصمم هوية متكاملة تظهر بشكل موحد في كل نقطة تواصل مع العميل، من الكارت الشخصي إلى المطبوعات والهدايا الدعائية.",
+    "items": [
+      {
+        "layout": "wide",
+        "image": "uploads/mock-business-card.jpg",
+        "alt": "Business card",
+        "category": "Stationery",
+        "title_en": "Business Card",
+        "title_ar": "الكارت الشخصي"
+      },
+      {
+        "layout": "wide",
+        "image": "uploads/mock-logo-cover.jpg",
+        "alt": "Logo cover",
+        "category": "Brand Cover",
+        "title_en": "Logo Cover",
+        "title_ar": "غلاف الشعار"
+      },
+      {
+        "layout": "sway",
+        "image": "uploads/mock-id-badge.jpg",
+        "alt": "ID badge",
+        "category": "Staff Identity",
+        "title_en": "ID Badge",
+        "title_ar": "كارت الهوية"
+      },
+      {
+        "layout": "push",
+        "image": "uploads/mock-mug.jpg",
+        "alt": "Branded mug",
+        "category": "Promotional Gifts",
+        "title_en": "Mug",
+        "title_ar": "المج المطبوع"
+      },
+      {
+        "layout": "vest",
+        "image": "uploads/vest-front.jpg",
+        "image_back": "uploads/vest-back.jpg",
+        "alt": "Branded vest front",
+        "alt_back": "Branded vest back",
+        "category": "Branded Workwear",
+        "title_en": "Branded Vest",
+        "title_ar": "السديري المطبوع (أمام وخلف)"
+      },
+      {
+        "layout": "pen",
+        "image": "uploads/mock-pens.jpg",
+        "alt": "Branded pens",
+        "category": "Promotional Gifts",
+        "title_en": "Pens",
+        "title_ar": "الأقلام المطبوعة"
+      }
+    ],
+    "vest_hint_en": "Scroll or tap to rotate",
+    "vest_hint_ar": "اسحب أو اضغط عشان يلف"
+  },
+  "why": {
+    "kicker_en": "Why Us",
+    "kicker_ar": "لماذا نحن",
+    "title_en": "Why KMP",
+    "title_ar": "لماذا نحن",
+    "items": [
+      {
+        "en": "A creative team with hands-on experience",
+        "ar": "فريق إبداعي بخبرة عملية"
+      },
+      {
+        "en": "High production quality",
+        "ar": "جودة إنتاج عالية"
+      },
+      {
+        "en": "Commitment to deadlines",
+        "ar": "التزام بالمواعيد"
+      },
+      {
+        "en": "Experience across restaurants, events, real estate, engineering, skincare, kids and retail",
+        "ar": "خبرة في المطاعم والفعاليات والعقارات والهندسة والعناية بالبشرة والأطفال والمحلات التجارية"
+      },
+      {
+        "en": "End-to-end solutions from idea to delivery",
+        "ar": "حلول متكاملة من الفكرة للتسليم"
+      }
+    ]
+  },
+  "logo_band": {
+    "image": "uploads/logo-band.jpg",
+    "alt": "KMP Kamera Media Production - Video production, photography, editing, live streaming, creative content, brand films, drone shots"
+  },
+  "contact": {
+    "kicker_en": "Contact",
+    "kicker_ar": "تواصل معنا",
+    "line1": "LET'S CREATE",
+    "line2": "TOGETHER",
+    "button": "Get in Touch",
+    "button_link": "tel:+201013731721",
+    "items": [
+      {
+        "type": "phone",
+        "label": "+20 101 373 1721",
+        "link": "tel:+201013731721"
+      },
+      {
+        "type": "phone",
+        "label": "+20 111 326 1804",
+        "link": "tel:+201113261804"
+      },
+      {
+        "type": "whatsapp",
+        "label": "WhatsApp · 101 373 1721",
+        "link": "https://wa.me/201013731721"
+      },
+      {
+        "type": "whatsapp",
+        "label": "WhatsApp · 111 326 1804",
+        "link": "https://wa.me/201113261804"
+      },
+      {
+        "type": "instagram",
+        "label": "Instagram · Kamera",
+        "link": "https://www.instagram.com/kamera63783?gwpx=aXR2aXo1azkzMWwx&utm_source=qr"
+      },
+      {
+        "type": "facebook",
+        "label": "Facebook · Kamera - كاميرا",
+        "link": "https://www.facebook.com/share/1E6zNL1d33/?mibextid=wwXIfr"
+      }
+    ]
+  },
+  "footer": {
+    "en": "KMP FOR MEDIA PRODUCTION",
+    "ar": "جميع الحقوق محفوظة"
+  }
+}
