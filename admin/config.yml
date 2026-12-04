@@ -7,8 +7,7 @@ backend:
   name: git-gateway
   repo: digitaldatav060-debug/kmp-site
   branch: main
-  # ↓↓ Replace SITE-ID with the id DecapBridge gives you (Step 3 in the guide)
-  identity_url: https://auth.decapbridge.com/sites/SITE-ID
+  identity_url: https://auth.decapbridge.com/sites/b1364cfe-aea4-4cb7-b410-8f459af2d2dd
   gateway_url: https://gateway.decapbridge.com
 
   commit_messages:
