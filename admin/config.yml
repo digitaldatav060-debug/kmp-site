@@ -1,13 +1,16 @@
 # =====================================================================
 #  KMP – Decap CMS
-#  Login: DecapBridge (email + password) → commits to GitHub → GitHub Pages
+#  Login: DecapBridge (Google or email + password) → commits to GitHub → GitHub Pages
 # =====================================================================
 
 backend:
   name: git-gateway
   repo: digitaldatav060-debug/kmp-site
   branch: main
-  identity_url: https://auth.decapbridge.com/sites/b1364cfe-aea4-4cb7-b410-8f459af2d2dd
+  auth_type: pkce
+  base_url: https://auth.decapbridge.com
+  auth_endpoint: /sites/b1364cfe-aea4-4cb7-b410-8f459af2d2dd/pkce
+  auth_token_endpoint: /sites/b1364cfe-aea4-4cb7-b410-8f459af2d2dd/token
   gateway_url: https://gateway.decapbridge.com
 
   commit_messages:
@@ -16,6 +19,13 @@ backend:
     delete: Delete {{collection}} “{{slug}}” - {{author-name}} via DecapBridge
     uploadMedia: Upload “{{path}}” - {{author-name}} via DecapBridge
     deleteMedia: Delete “{{path}}” - {{author-name}} via DecapBridge
+
+# Login with Google / email (PKCE)
+auth:
+  email_claim: email
+  first_name_claim: first_name
+  last_name_claim: last_name
+  avatar_url_claim: avatar_url
 
 # Used only when the CMS is opened on localhost with `npx decap-server`
 local_backend: true
